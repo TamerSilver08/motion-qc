@@ -1,0 +1,13 @@
+# Python caches
+__pycache__/
+
+# Virtual environment
+.venv/
+
+# Test and tools caches
+.pytest_cache/
+.ruff_cache/
+
+# Mocap and sensor data
+*.c3d
+*.xdf
