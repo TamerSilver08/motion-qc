@@ -8,14 +8,14 @@ Who it's for:
 - A research lab with C3D files from a biomechanics study, checking data quality before analysis
 - A student or small studio without access to a big package like Shogun or Nexus
 
-Personal Project - WIP
+## Planned Checks
 
-# Planned Checks
-
-- Markers trajectory gaps
-- Markers trajectory quality
-- Markers reconstruction errors
-- Markers labelling issues
-- Markers falling/detachment
+- Marker trajectory gaps
+- Marker trajectory quality
+- Marker reconstruction errors
+- Marker labelling issues
+- Marker falling/detachment
 - Volume calibration quality
 - Missing forceplates steps
+
+Personal Project - WIP
